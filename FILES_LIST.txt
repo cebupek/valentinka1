@@ -1,0 +1,42 @@
+📦 СОДЕРЖИМОЕ ПРОЕКТА / PROJECT CONTENTS
+========================================
+
+📄 HTML файлы (HTML files):
+---------------------------
+✅ index.html - Главная страница с 5 кнопками (Main page with 5 buttons)
+✅ greeting.html - Открытка-приветствие (Greeting card)
+✅ valentine1.html - Валентинка #1 (Valentine #1)
+✅ valentine_heart.html - Валентинка с сердечками (Valentine with hearts)
+✅ valentine_sky.html - Небесная валентинка (Sky valentine)
+✅ valentine_story.html - История любви (Love story)
+
+⚙️ Конфигурационные файлы (Configuration files):
+-------------------------------------------------
+✅ server.js - Node.js сервер с KEEP-ALIVE (Server with keep-alive)
+✅ package.json - Зависимости проекта (Project dependencies)
+✅ .gitignore - Игнорируемые файлы для Git (Ignored files for Git)
+
+📚 Документация (Documentation):
+---------------------------------
+✅ README.md - Полная инструкция на русском (Full guide in Russian)
+✅ KEEP_ALIVE_GUIDE.md - Инструкция keep-alive на английском (Keep-alive guide in English)
+✅ КАК_НЕ_ЗАСНУТЬ.md - Инструкция keep-alive на русском (Keep-alive guide in Russian)
+
+🔥 КЛЮЧЕВАЯ ФИЧА (KEY FEATURE):
+--------------------------------
+✅ Встроенный автоматический keep-alive!
+✅ Built-in automatic keep-alive!
+✅ Сайт НЕ ЗАСНЕТ на Render бесплатном тарифе!
+✅ Site will NOT SLEEP on Render free tier!
+
+🚀 БЫСТРЫЙ СТАРТ (QUICK START):
+-------------------------------
+1. Загрузи все файлы на GitHub (Upload all files to GitHub)
+2. Подключи к Render.com (Connect to Render.com)
+3. Настрой команды (Configure commands):
+   - Build: npm install
+   - Start: npm start
+   - Instance: FREE
+4. Готово! Сайт работает 24/7 (Done! Site works 24/7)
+
+❤️ Всё готово для подарка Лизе! (Everything ready for Liza's gift!)
